@@ -2113,7 +2113,7 @@
 			)
 		)
 	)
-	(global_label "TX_EXT"
+	(global_label "TX_PRIME"
 		(shape bidirectional)
 		(at 140.97 63.5 180)
 		(fields_autoplaced yes)
@@ -2425,7 +2425,7 @@
 			)
 		)
 	)
-	(global_label "RX_EXT"
+	(global_label "RX_SEC"
 		(shape bidirectional)
 		(at 39.37 139.7 180)
 		(fields_autoplaced yes)
@@ -2521,7 +2521,7 @@
 			)
 		)
 	)
-	(global_label "TX_EXT"
+	(global_label "TX_SEC"
 		(shape bidirectional)
 		(at 39.37 142.24 180)
 		(fields_autoplaced yes)
@@ -3289,7 +3289,7 @@
 			)
 		)
 	)
-	(global_label "RX_EXT"
+	(global_label "RX_PRIME"
 		(shape bidirectional)
 		(at 140.97 66.04 180)
 		(fields_autoplaced yes)
